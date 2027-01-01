@@ -1,0 +1,31 @@
+1,'1','Edinburgh College','C800A1',1567129,3
+2,'2','College Edinburgh','C800A1',1567161,3
+3,'3','Westmount','91469B',1567163,3
+4,'4','York','1988B7',1567164,3
+5,'5','Goodwin','921B1E',1567165,3
+6,'6','Ironwood','ED1C24',1567191,3
+7,'7','Niska','682C91',1567192,3
+8,'8','Stone Road Mall','0082B1',1567193,3
+9,'9','Waterloo','A54686',1567194,3
+10,'10','Paisley','CAAAD5',1567130,3
+11,'11','Silvercreek','5C7AAE',1567131,3
+12,'12','Delhi','008290',1567132,3
+13,'13','Eastview','811167',1567133,3
+14,'14','Grange','485E88',1567134,3
+15,'15','College','8F7140',1567135,3
+16,'16','Southgate','29712A',1567136,3
+17,'17','Woodlawn Watson','CB640A',1567137,3
+18,'18','Watson Woodlawn','CB640A',1567138,3
+19,'19','Hanlon Creek','0000FF',1567160,3
+20,'20','Northwest Industrial','556940',1567162,3
+98,'98','Speedvale','B04606',1567195,3
+99,'99','Mainline','4F832E',1567196,3
+10004,'WHanSco','West Hanlon Scottsdale','008000',1567254,3
+10006,'EdiCol','Edinburgh Colonial','008000',1567199,3
+10007,'IroHarv','Ironwood Harvard','008000',1567224,3
+10008,'SunLN','Sunday Late Night','008000',1567231,3
+11198,'99Lite','99 Lite','008000',1567197,3
+210050,'50U','Scottsdale','AF81E9',1567166,3
+210052,'52U','Kortright','008290',1567167,3
+210056,'56U','Colonial','F54549',1567168,3
+210058,'58U','Edinburgh','91469B',1567169,3
